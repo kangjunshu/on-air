@@ -1,0 +1,10 @@
+{
+  "name": "on-air",
+  "private": true,
+  "version": "1.0.0",
+  "description": "走进演播室 · Yuye 滚动漫画作品页",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8000"
+  }
+}
