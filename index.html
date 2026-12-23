@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>走进演播室 · Yuye</title>
+<meta name="description" content="一名播音生的十二幕：滚动漫画、视差与声线选择。" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+<body>
+<div id="stage" aria-label="走进演播室，十二幕滚动漫画"></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div id="speed" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wordmark">YUYE<i>.</i><small>播音与主持</small></div>
+  <nav class="pill" id="pill" aria-label="故事与作品切换">
+    <span class="thumb"></span>
+    <button id="pillStory" class="on">故事<small>STORY</small></button>
+    <button id="pillWorks">作品<small>WORKS</small></button>
+  </nav>
+</header>
+<div class="side-note">走进演播室 · 十二幕</div>
+
+<div class="progress" aria-hidden="true">
+  <span class="chap"><b id="chapNow">01</b> / 12</span>
+  <span class="track"><span class="fill" id="progFill"></span></span>
+  <span class="hint">滚动 · 横拖翻页 · 点漫画格</span>
+</div>
+<nav id="indexRail" aria-label="十二幕索引"></nav>
+<div id="cursor" aria-hidden="true"><span id="cursorText">向下滚动</span></div>
+<div id="spacer"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
